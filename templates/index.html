@@ -47,28 +47,28 @@
     var dumpyardMarker = null;
 
     function getBinIcon(fill, status) {
-      let iconUrl = "/static/icons/bin_green.png";
-      if (fill < 50) iconUrl = "/static/icons/bin_green.png";
-      else if (fill < 80) iconUrl = "/static/icons/bin_orange.png";
-      else iconUrl = "/static/icons/bin_red.png";
-      if (status === "failed") iconUrl = "/static/icons/bin_black.png";
+      let iconUrl = "/Static/Icons/bin_green.png";
+      if (fill < 50) iconUrl = "/Static/Icons/bin_green.png";
+      else if (fill < 80) iconUrl = "/Static/Icons/bin_yellow.png";
+      else iconUrl = "/Static/Icons/bin_red.png";
+      if (status === "failed") iconUrl = "/Static/Icons/bin_black.png";
       return L.icon({iconUrl, iconSize:[26,26], iconAnchor:[13,13]});
     }
 
     function getTruckIcon() {
-      return L.icon({iconUrl:"/static/icons/truck.png", iconSize:[32,32], iconAnchor:[16,16]});
+      return L.icon({iconUrl:"/Static/Icons/truck.png", iconSize:[32,32], iconAnchor:[16,16]});
     }
 
     function getDumpyardIcon() {
-      return L.icon({iconUrl:"/static/icons/dumpyard.png", iconSize:[34,34], iconAnchor:[17,17]});
+      return L.icon({iconUrl:"/Static/Icons/dumpyard.png", iconSize:[34,34], iconAnchor:[17,17]});
     }
 
     const workers = [
-      {name:"Worker1", img:"/static/icons/worker.png"},
-      {name:"Worker2", img:"/static/icons/worker.png"},
-      {name:"Worker3", img:"/static/icons/worker.png"},
-      {name:"Worker4", img:"/static/icons/worker.png"},
-      {name:"Worker5", img:"/static/icons/worker.png"}
+      {name:"Worker1", img:"/Static/Icons/worker.png"},
+      {name:"Worker2", img:"/Static/Icons/worker.png"},
+      {name:"Worker3", img:"/Static/Icons/worker.png"},
+      {name:"Worker4", img:"/Static/Icons/worker.png"},
+      {name:"Worker5", img:"/Static/Icons/worker.png"}
     ];
     let workerIndex = 0;
 
